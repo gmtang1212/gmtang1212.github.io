@@ -1,98 +1,147 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
-	"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-		<html xmlns="http://www.w3.org/1999/xhtml">
-<html>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
 <head>
-	<title>唐高民课题组</title>
-	<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
-	<meta http-equiv="Content-Language" content="en-us" />
-	<meta name="MSSmartTagsPreventParsing" content="true" />
-	<meta name="description" content="唐高民" />
-	<meta name="keywords" content="free,css,template,business" />
-	<meta name="author" content="张景星"/>
-	<link rel="stylesheet" type="text/css" href="images/style.css">
-	<link rel="alternate" type="application/rss+xml" title="RSS 2.0" href="rss/" />
-	<link rel="shortcut icon" href="./images/favicon.ico" >
+    <title>Gaomin Tang's Group - Home</title>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <link rel="stylesheet" type="text/css" href="images/style.css">
+    <link rel="shortcut icon" href="./images/favicon.ico" >
+    <style>
+        /* 全局样式 */
+        body { background-color: #ffffff; color: #333; font-family: "Segoe UI", Arial, "Microsoft YaHei", sans-serif; margin: 0; padding: 0; }
+        .content { background-color: #ffffff; min-height: 1200px; padding-top: 0; }
 
+        /* 顶部标题区 - 确保在最上方 */
+        .subtitle { padding: 5px 0 10px 0; text-align: center; }
+        .subtitle h1 { font-size: 32px; font-weight: 600; color: #000; margin: 0; letter-spacing: 3px; }
+        .subtitle h2 { font-size: 24px; font-weight: 600; color: #000; margin: 12px 0 0 0;  letter-spacing: 1.5px; }
+
+        /* 导航栏 - 位于标题下方且居中 */
+        .topmenu { width: 100%; border-bottom: 2px solid #f0f0f0; margin-top: 25px; background: #fff; clear: both; }
+        .nav { list-style: none; padding: 0; margin: 0; display: flex; justify-content: center; align-items: center; }
+        .nav li { margin: 0 30px; padding: 15px 0; font-size: 19px; font-weight: 500; position: relative; white-space: nowrap; }
+        .nav li a { text-decoration: none; color: #333; transition: 0.3s; }
+        .nav li:hover a { color: #0056b3; }
+        .nav li::after { content: ''; position: absolute; width: 0; height: 3px; bottom: -2px; left: 0; background-color: #0056b3; transition: 0.3s; }
+        .nav li:hover::after, .nav li.active-page::after { width: 100%; }
+        .nav li.active-page { color: #0056b3; font-weight: bold; }
+
+        /* 内容容器 */
+        .main-container { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+        .section-header { border-left: 5px solid #0056b3; padding-left: 15px; margin: 40px 0 20px 0; font-size: 28px; font-weight: 600; color: #000; }
+        .bio-text { line-height: 1.8; font-size: 17px; color: #000; margin-bottom: 20px; }
+        
+        /* 经历列表样式 */
+        .experience-list { list-style: none; padding: 0; margin: 0; }
+        .experience-item { padding: 8px 0; border-bottom: 1px solid #f9f9f9; font-size: 17px; display: flex; }
+        .exp-date { min-width: 160px; font-weight: 500; color: #000; }
+        .exp-desc { color: #000; }
+
+        /* 研究方向样式 */
+        .res-intro-box { margin-bottom: 30px; }
+        .res-intro-box h3 { color: #0056b3; font-size: 20px; margin: 25px 0 10px 0; }
+        .lang-cn { font-size: 17px; line-height: 1.8; color: #000; margin-bottom: 10px; text-align: justify; }
+        .lang-en { font-size: 17px; line-height: 1.6; color: #000; text-align: justify; font-style: normal; border-left: 3px solid #eee; padding-left: 15px; margin-bottom: 20px; }
+
+        #footer { text-align: center; padding: 60px 0 30px 0; color: #999; font-size: 13px; border-top: 1px solid #eee; margin-top: 50px; }
+    </style>
 </head>
-<script type="text/javascript">  
- var url = window.location.href;  
- if (url.indexOf("https") < 0) {  
- url = url.replace("http:", "https:");  
- window.location.replace(url);  
- }  
- </script> 
+
 <body>
 <div class="content">
-        <br>
-		<div class="subtitle">
-			<h1 align="center"><strong>欢迎来到唐高民的量子输运课题组</strong></h1>
-			<h2 align="center"><strong>Quantum Transport Group at GSCAEP</strong></h1>
+    <div class="subtitle">
+        <h1>欢迎来到唐高民的量子输运课题组</h1>
+        <h2>Quantum Transport Theory Group at GSCAEP</h2>
+    </div>
+
+	<img src="./images/logo.png" style="width:100px; height:100px; margin-left:90px;  margin-top:30px; position:absolute" />
+	<img src="./images/bldg.jpg" style="width:250px; height:100px; margin-left:870px; margin-top:30px;" />
+
+    <div class="topmenu">
+        <ul class="nav">
+            <li class="active-page">首页 Home</li>
+            <li><a href="Publication.html">发表 Publications</a></li>
+            <li><a href="Member.html">成员 Members</a></li>
+            <li><a href="Research.html">研究 Research</a></li>    
+        </ul>
+    </div>
+
+    <div class="main-container">
+        <div style="overflow: hidden; margin-bottom: 30px;">
+            <img src="./images/GTang.JPG" alt="Gaomin Tang" height="200" style="float:left; margin-right:30px; border-radius:8px;">
+            <div style="padding-top: 10px;">
+                <h2 style="border:none; padding:0; margin:0 0 10px 0; font-size: 26px;">唐高民 (Gaomin Tang) 研究员</h2>
+                <p class="bio-text">
+                    博士生导师 | 入选国家级青年人才计划<br>
+                    工作单位：中国工程物理研究院研究生院 (GSCAEP)<br>
+                    Affiliation: Graduate School of China Academy of Engineering Physics, Beijing 100193, China<br>
+					Office：北京市海淀区西北旺东路10号院东区9号楼 C513<br>
+					Tel：(010) 5698 1865 | email：gmtang@gscaep.ac.cn<br>
+                </p>
+            </div>
+        </div>
+
+        <div class="section-header">教育和工作经历 Education and Experience</div>
+        <div class="experience-list">
+            <div class="experience-item">
+                <span class="exp-date">2023.10 — present</span>
+                <span class="exp-desc">中物院研究生院，研究员 | Researcher, GSCAEP</span>
+            </div>
+            <div class="experience-item">
+                <span class="exp-date">2022.11 — 2023.10</span>
+                <span class="exp-desc">中物院研究生院，副研究员 | Associate Researcher, GSCAEP</span>
+            </div>
+            <div class="experience-item">
+                <span class="exp-date">2022.06 — 2022.11</span>
+                <span class="exp-desc">香港科技大学，访问学者 | Visiting Scholar, HKUST</span>
+            </div>
+            <div class="experience-item">
+                <span class="exp-date">2019.03 — 2022.04</span>
+                <span class="exp-desc">巴塞尔大学，博士后 | Postdoc, University of Basel</span>
+            </div>
+            <div class="experience-item">
+                <span class="exp-date">2018.02 — 2019.02</span>
+                <span class="exp-desc">新加坡国立大学，博士后 | Postdoc, National University of Singapore</span>
+            </div>
+            <div class="experience-item">
+                <span class="exp-date">2016.09 — 2018.02</span>
+                <span class="exp-desc">香港大学，博士后 | Postdoc, The University of Hong Kong</span>
+            </div>
+            <div class="experience-item">
+                <span class="exp-date">2012.09 — 2016.09</span>
+                <span class="exp-desc">香港大学，博士 | Ph.D., The University of Hong Kong</span>
+            </div>
+            <div class="experience-item">
+                <span class="exp-date">2008.09 — 2012.07</span>
+                <span class="exp-desc">电子科技大学，学士 | B.Sc., University of Electronic Science and Technology of China</span>
+            </div>
+			
+			 <p class="lang-en"> I earned my Ph.D. in physics at the University of Hong Kong in 2026 under the supervision of Prof. Jian Wang. I then continued as a postdoctoral researcher with Prof. Jian Wang for one and half years. In 2018, I joined Prof. Jian-Sheng Wang’s group at National University of Singapore, where I began working on near-field thermal radiation. To broaden my research portfolio, I subsequently worked with Prof. Christoph Bruder at the University of Basel from 2019 to 2022 on quantum transport in superconducting junctions. Following that, I spent six months as a visiting scholar in Prof. Che Ting Chan’s group at the Hong Kong University of Science and Technology. At the end of 2022, I joined the Graduate School of the China Academy of Engineering Physics through the Overseas Young Talent Program, where I established my own research group. Our work focuses on quantum transport, with a particular emphasis on thermophotonics. </p>
+        </div>
+
+        <div class="section-header">研究方向 Research Interests</div>
+		
+		<div class="res-intro-box">
+			<p class="lang-cn">理论研究涉及量子材料、光与物质相互作用及非平衡热力学等前沿交叉领域。</p>
+			<p class="lang-en">Our research involves areas including quantum materials, light–matter interactions, and nonequilibrium thermodynamics.</p>
 		</div>
         
-            <img src="./images/logo.png"style="width:60px;height:60px;margin-left:120px;margin-top:50px;margin-bottom:0px; padding-bottom:0px;position:absolute" />
-			<img src="./images/zd.jpg"style="width:250px;height:100px;margin-left:630px;margin-top:30px;margin-bottom:0px; padding-bottom:0px;" />
-       
+        <div class="res-intro-box">		
+            <h3>1. 热光子学 (Thermophotonics)</h3>
+            <p class="lang-cn">	课题组致力于深化对非平衡态热涨落的理论描述与理解，并将其应用于热光子学这一交叉前沿。通过探索具有独特红外光学响应和特殊电子结构的自然材料、人工纳米结构以及新型量子材料，旨在建立理论框架和探索新器件来提取并调控辐射热流。我们的研究重点在于将辐射热流更高效地转换为电能（热光伏）。这种技术有望在热管理、辐射制冷、可再生能源及光电子器件等领域产生深远影响。同时我们也探索利用热辐射调控非平衡量子物态。</p>
+            <p class="lang-en"> We focuse on improving the theoretical description and understanding of nonequilibrium thermal fluctuations, applying them to the interdisciplinary frontier of thermophotonics. By investigating the unique infrared optical and electronic properties of natural materials, nanostructures, and emerging quantum materials, we aim to develop theoretical formalism and propose new devices to extract and tailor radiative heat flow. A primary focus is enhancing the conversion efficiency of radiative heat into electricity. This thermophotovoltaic technology could have impact on thermal management, radiative cooling, renewable energy, and optoelectronics. We also explore the manipulation of nonequilibrium quantum states of matter using thermal radiation.</p>
+        </div>
 
- 
-		
- 
-<! ======================= navigation Bar=============================================>	
-	<div class="topmenu">
-		<div class="nav">
-			<li>首页 Home </li>
-			<li><a href="Publication.html">发表 Publications</a></li>
-			<li><a href="Group.html">成员 Members</a></li>
-			<li><a href="Research.html">研究 Research </a></li>
-                    
-		</div>
-	</div>	
+        <div class="res-intro-box">
+            <h3>2. 超导器件 (Superconducting devices)</h3>
+            <p class="lang-cn">课题组探究超导异质结中的新奇量子效应。研究内容涵盖约瑟夫森效应、安德烈夫束缚态等相干输运过程，旨在为新型超导量子器件提供理论指导。</p>
+            <p class="lang-en">We are also interested in novel quantum effects in hybrid superconducting systems. Our research covers Josephson effects, Andreev bound states, and coherent transport processes, providing theoretical understanding for new superconducting devices.</p>
+        </div>
 
+    </div>
 
-<! ======================= Main Content=============================================>	
-    <div class="content1"> 	   
-		<div class="sub1">
-			<img class="picfloatshadow" alt="loading" height="150" src="./images/tgm.png" align="left" hspace="5">
-		</div>
-		
-		<div class="sub2">
-			<h2>唐高民（Gaomin Tang） 副研究员</h2>
-			<hr size="9" color="#000000"align="left"width="550">
-			<h3>入选国家级青年人才项目<br>
-			工作单位:中国工程物理研究院研究生院<br></h3>
-		</div>
-		<div class="sub3">
-			<h2>教育和工作经历</h2>
-			<hr size="5" color="#000000"align="left"width="680">	  
-			<h3>2022.11--现在，中物院研究生院，副研究员<br>
-            2022.06--2022.11，香港科技大学，访问学者<br>
-            2019.03--2022.04，巴塞尔大学，博士后<br>
-            2018.02--2019.02，新加坡国立大学，博士后<br>
-            2016.09--2018.02，香港大学，博士后<br> 
-			2012.09--2016.09，香港大学，博士<br> 
-			2008.09--2012.07，电子科技大学，学士<br> 	</h3>
-		</div>	
-		<div class="sub4">
-			<h2>联系方式</h2>
-			<hr size="5" color="#000000"align="left"width="400">
-			<h3>办公地点：北京市海淀区西北旺东路10号院东区9号楼 C513<br>
-            电话：（010）5698 1865<br>
-            邮箱：gmtang@gscaep.ac.cn<br> 
-            <a href="https://scholar.google.com/citations?hl=en&user=mDnJ0G0AAAAJ">Google Scholar</a><br></h3>
-		</div>
-	    </div>	
-        
-		<div class="introduction">	
-        	<h2>Research Areas</h2>
-			<hr size="5" color="#000000"align="left"width="750">
-            <h3>quantum transport, superconductivity, nanophotonics and thermal radiation, open quantum systems<br>  </h3>
-                   
-     
-		<div id="footer"> <hr /> Copyright &copy; 2022 GM.T.
-		</div>
-
-	</div>
-
+    <div id="footer">
+        Copyright &copy; 2026 G.TANG | Quantum Transport Theory Group
+    </div>
+</div>
 </body>
 </html>
-

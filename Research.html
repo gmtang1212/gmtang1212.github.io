@@ -1,75 +1,85 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
-	"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-		<html xmlns="http://www.w3.org/1999/xhtml">
-<html>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
 <head>
-	<title>唐高民课题组</title>
-	<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
-	<meta http-equiv="Content-Language" content="en-us" />
-	<meta name="MSSmartTagsPreventParsing" content="true" />
-	<meta name="description" content="唐高民" />
-	<meta name="keywords" content="free,css,template,business" />
-	<meta name="author" content="张景星"/>
-	<link rel="stylesheet" type="text/css" href="images/style.css">
-	<link rel="alternate" type="application/rss+xml" title="RSS 2.0" href="rss/" />
-	<link rel="shortcut icon" href="./images/favicon.ico" >
+    <title>Gaomin Tang's Group - Research</title>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <link rel="stylesheet" type="text/css" href="images/style.css">
+    <link rel="shortcut icon" href="./images/favicon.ico" >
+    <style>
+        /* 全局样式 */
+        body { background-color: #ffffff; color: #333; font-family: "Segoe UI", Arial, "Microsoft YaHei", sans-serif; margin: 0; padding: 0; }
+        .content { background-color: #ffffff; min-height: 1200px; padding-top: 0; }
 
+        /* 顶部标题区 - 确保在最上方 */
+        .subtitle { padding: 5px 0 10px 0; text-align: center; }
+        .subtitle h1 { font-size: 32px; font-weight: 600; color: #000; margin: 0; letter-spacing: 3px; }
+        .subtitle h2 { font-size: 24px; font-weight: 600; color: #000; margin: 12px 0 0 0;  letter-spacing: 1.5px; }
+
+        /* 导航栏 - 位于标题下方且居中 */
+        .topmenu { width: 100%; border-bottom: 2px solid #f0f0f0; margin-top: 25px; background: #fff; clear: both; }
+        .nav { list-style: none; padding: 0; margin: 0; display: flex; justify-content: center; align-items: center; }
+        .nav li { margin: 0 30px; padding: 15px 0; font-size: 19px; font-weight: 500; position: relative; white-space: nowrap; }
+        .nav li a { text-decoration: none; color: #333; transition: 0.3s; }
+        .nav li:hover a { color: #0056b3; }
+        .nav li::after { content: ''; position: absolute; width: 0; height: 3px; bottom: -2px; left: 0; background-color: #0056b3; transition: 0.3s; }
+        .nav li:hover::after, .nav li.active-page::after { width: 100%; }
+        .nav li.active-page { color: #0056b3; font-weight: bold; }
+		
+		  /* 研究方向样式 */
+        .res-intro-box { margin-bottom: 30px; }
+        .res-intro-box h3 { color: #0056b3; font-size: 20px; margin: 25px 0 10px 0; }
+        .lang-cn { font-size: 17px; line-height: 1.8; color: #000; margin-bottom: 10px; text-align: justify; }
+        .lang-en { font-size: 17px; line-height: 1.6; color: #000; text-align: justify; font-style: normal; border-left: 3px solid #eee; padding-left: 15px; margin-bottom: 20px; }
+	
+        #footer { text-align: center; padding: 40px 0; color: #999; font-size: 13px; border-top: 1px solid #eee; margin-top: 50px; }
+    </style>
 </head>
-<script type="text/javascript">  
- var url = window.location.href;  
- if (url.indexOf("https") < 0) {  
- url = url.replace("http:", "https:");  
- window.location.replace(url);  
- }  
- </script> 
+
 <body>
 <div class="content">
-        <br>
-		<div class="subtitle">
-			<h1 align="center"><strong>欢迎来到唐高民的量子输运课题组</strong></h1>
-			<h2 align="center"><strong>Quantum Transport Group at GSCAEP</strong></h1>
-		</div>
-        
-            <img src="./images/logo.png"style="width:60px;height:60px;margin-left:120px;margin-top:50px;margin-bottom:0px; padding-bottom:0px;position:absolute" />
-			<img src="./images/zd.jpg"style="width:250px;height:100px;margin-left:630px;margin-top:30px;margin-bottom:0px; padding-bottom:0px;" />
-     
- 
- 
-		
- 
-<! ======================= navigation Bar=============================================>	
-	<div class="topmenu">
-		<div class="nav">
-			<li><a href="index.html">首页 Home </a></li>
-			<li><a href="Publication.html">论文 Publications</a></li>
-			<li><a href="Group.html">发表 Members</a></li>
-			<li>研究 Research </li>            
-		</div>
-	</div>	
+    <div class="subtitle">
+        <h1>欢迎来到唐高民的量子输运课题组</h1>
+        <h2>Quantum Transport Theory Group at GSCAEP</h2>
+    </div>
+	<img src="./images/logo.png" style="width:100px; height:100px; margin-left:90px; margin-top:30px; position:absolute" />
+	<img src="./images/bldg.jpg" style="width:250px; height:100px; margin-left:870px; margin-top:30px;" />
+
+    <div class="topmenu">
+        <ul class="nav">
+            <li><a href="index.html">首页 Home</a></li>
+            <li><a href="Publication.html">发表 Publications</a></li>
+            <li><a href="Member.html">成员 Members</a></li>
+            <li class="active-page">研究 Research</li>    
+        </ul>
+    </div>
 
 
-<! ======================= Main Content=============================================>	
-    <div class="content3"> 	   
-	  <div class="sub5">
-			<h2>研究方向</h2>
-			<hr size="5" color="#000000"align="left"width="750">
-			<h4>			
-						<p>用非平衡态格林函数方法研究介观系统的电子，自旋以及热能的量子输运性质</p>
-            			<p>超导电子器件以及非平衡态超导电性</p>
-            			<p>纳米光学以及在热能输运中的应用</p>
-            			<p>量子开放系统</p>
-            			<p>研究内容兼顾理论物理与实际应用</p></h4>
-			
-			
-			
-		
-  </div>	
-  <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-  <div id="footer"> <hr /> Copyright &copy; 2022 GM.T.
-		</div>
+	<div class="res-intro-box">		
+		<h3> 横向热光伏 | Transverse thermophotovoltaics</h3>
+		<p class="lang-cn">	近场热光伏效应通过利用热辐射源与光伏电池之间的近场倏逝波耦合，可显著突破黑体辐射极限，在热光能量转换领域具有重要前景。传统热光伏效应一般依赖半导体p-n结或肖特基结构，电流方向沿温度梯度方向。唐高民等人于2021年提出了横向热光伏的新概念：在两个辐射体之间，可在垂直于温度梯度的方向上产生电流，为热光能量转换提供了新的范式（详见：<a href="DOI: https://doi.org/10.1103/PhysRevLett.127.247401" target="_blank">Phys. Rev. Lett. 127, 247401 (2021)</a>）。然而，该效应能否实现及其微观物理机制仍有待探索。课题组基于微观理论，揭示了近场热辐射通过非互易表面等离子激元驱动横向电流的物理机制，为横向热光伏效应奠定了理论基础（详见：<a href="https://doi.org/10.1103/kl16-bw43" target="_blank">Phys. Rev. Lett. 136, 176901 (2026)</a>）。</p>
+		<p class="lang-en"> Based on microscopic theory, the group revealed the physical mechanism of near-field thermal radiation driving transverse currents via non-reciprocal surface plasmon polaritons, laying the theoretical foundation for the transverse thermophotovoltaic effect (see: <a href="https://doi.org/10.1103/kl16-bw43" target="_blank">Phys. Rev. Lett. 136, 176901 (2026)</a> for details). </p>
+	</div>
+	
+	<div class="res-intro-box">		
+		<h3> 含时驱动热辐射 | Time-modulated thermal radiation</h3>
+		<p class="lang-cn">	周期性时间调制可以增强热光的相干性，从而实现对辐射热流的精准调控并产生新奇效应。我们利用非平衡格林函数方法，建立了超越传统涨落电动力学描述的理论框架，用以描述含时驱动下的热辐射现象。详见：<a href="https://doi.org/10.1103/PhysRevB.109.085428" target="_blank">Phys. Rev. B 109, 085428 (2024)</a>; <a href="https://doi.org/10.1103/74rq-f642" target="_blank">Phys. Rev. B 112, L041401 (2025)</a>; <a href="https://doi.org/10.1103/715s-xcy8" target="_blank">Phys. Rev. B 113, 085414 (2026)</a>。</p>
+		<p class="lang-en"> Periodic time modulation can enhance the coherence of thermal photons, thereby enabling the manipulation of radiative heat flux and the emergence of novel effects. Using the nonequilibrium Green's Function formalism, we established a theoretical framework that goes beyond conventional fluctuational electrodynamics to describe thermal radiation under Floquet driving. For further details, see: <a href="https://doi.org/10.1103/PhysRevB.109.085428" target="_blank">Phys. Rev. B 109, 085428 (2024)</a>; <a href="https://doi.org/10.1103/74rq-f642" target="_blank">Phys. Rev. B 112, L041401 (2025)</a>; <a href="https://doi.org/10.1103/715s-xcy8" target="_blank">Phys. Rev. B 113, 085414 (2026)</a>. </p>
+	</div>
+	
+	<div class="res-intro-box">		
+		<h3> 蜃景能隙 | Mirage gaps</h3>
+		<p class="lang-cn">	在二维伊辛超导里，面内磁场会诱导自旋三态配对和相应的蜃景能隙。蜃景能隙出现在远离费米能级大约自旋轨道耦合强度的能量处。这打破了我们对超导配对只能发生在费米能附近的传统观念。由于伊辛超导的自旋单态和三态配对可被相应的铁磁层提供的交换场调控，我们可以通过控制交换场的大小以及相对方向来调节约瑟夫森结中超电流和超自旋流。此外，蜃景能隙通过抑制石墨烯势场波动的影响，增强了观测镜面安德烈耶夫反射的实验鲁棒性。详见：
+		<a href="https://doi.org/10.1103/PhysRevLett.126.237001" target="_blank">Phys. Rev. Lett. 126, 237001 (2021)</a>; 
+        <a href="https://doi.org/10.1103/PhysRevB.104.L241413" target="_blank">Phys. Rev. B 104, L241413 (2021)</a>; 
+        <a href="https://doi.org/10.1103/ydwg-y4f8" target="_blank">Phys. Rev. B 112, L081407 (2025)</a>。 </p>
+		<p class="lang-en"> In 2D Ising superconductors, an in-plane magnetic field induces mirage gaps with spin-triplet pairings. The mirage gaps emerge at (high) energies of the order of the spin-orbit coupling strength. This challenges the conventional paradigm that superconducting pairing is restricted to the vicinity of the Fermi surface. The highly tunable spin-triplet pairing correlations allow to modulate the charge and spin supercurrents through in-plane magnetic exchange fields. Furthermore, the mirage gap enhances the experimental robustness of observing specular Andreev reflection by effectively suppressing the impact of potential fluctuations in graphene. For further details, see: <a href="https://doi.org/10.1103/PhysRevLett.126.237001" target="_blank">Phys. Rev. Lett. 126, 237001 (2021)</a>; 
+        <a href="https://doi.org/10.1103/PhysRevB.104.L241413" target="_blank">Phys. Rev. B 104, L241413 (2021)</a>; 
+        <a href="https://doi.org/10.1103/ydwg-y4f8" target="_blank">Phys. Rev. B 112, L081407 (2025)</a>. </p>
+	</div>
 
-</div>	
-
-
+    <div id="footer">
+        Copyright &copy; 2026 G.TANG | Quantum Transport Theory Group
+    </div>
+</div>
 </body>
 </html>

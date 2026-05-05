@@ -1,128 +1,181 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
-	"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-		<html xmlns="http://www.w3.org/1999/xhtml">
-<html>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
 <head>
-	<title>唐高民课题组</title>
-	<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
-	<meta http-equiv="Content-Language" content="en-us" />
-	<meta name="MSSmartTagsPreventParsing" content="true" />
-	<meta name="description" content="唐高民" />
-	<meta name="keywords" content="free,css,template,business" />
-	<meta name="author" content="张景星"/>
-	<link rel="stylesheet" type="text/css" href="images/style.css">
-	<link rel="alternate" type="application/rss+xml" title="RSS 2.0" href="rss/" />
-	<link rel="shortcut icon" href="./images/favicon.ico" >
+    <title>Gaomin Tang's Group - Publications</title>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <link rel="stylesheet" type="text/css" href="images/style.css">
+    <link rel="shortcut icon" href="./images/favicon.ico" >
+    <style>
+        /* 全局样式 */
+        body { background-color: #ffffff; color: #333; font-family: "Segoe UI", Arial, "Microsoft YaHei", sans-serif; margin: 0; padding: 0; }
+        .content { background-color: #ffffff; min-height: 1200px; padding-top: 0; }
 
+        /* 顶部标题区 - 确保在最上方 */
+        .subtitle { padding: 5px 0 10px 0; text-align: center; }
+        .subtitle h1 { font-size: 32px; font-weight: 600; color: #000; margin: 0; letter-spacing: 3px; }
+        .subtitle h2 { font-size: 24px; font-weight: 600; color: #000; margin: 12px 0 0 0;  letter-spacing: 1.5px; }
+
+        /* 导航栏 - 位于标题下方且居中 */
+        .topmenu { width: 100%; border-bottom: 2px solid #f0f0f0; margin-top: 25px; background: #fff; clear: both; }
+        .nav { list-style: none; padding: 0; margin: 0; display: flex; justify-content: center; align-items: center; }
+        .nav li { margin: 0 30px; padding: 15px 0; font-size: 19px; font-weight: 500; position: relative; white-space: nowrap; }
+        .nav li a { text-decoration: none; color: #333; transition: 0.3s; }
+        .nav li:hover a { color: #0056b3; }
+        .nav li::after { content: ''; position: absolute; width: 0; height: 3px; bottom: -2px; left: 0; background-color: #0056b3; transition: 0.3s; }
+        .nav li:hover::after, .nav li.active-page::after { width: 100%; }
+        .nav li.active-page { color: #0056b3; font-weight: bold; }
+		
+        .pub-container { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+		/* 新增：注释与 Google Scholar 链接样式 */
+        .pub-note { background-color: #f8f9fa; padding: 20px; border-radius: 8px; margin-bottom: 30px; line-height: 1.6; font-size: 18px; border-left: 5px solid #0056b3; }
+        .pub-note a { color: #0056b3; text-decoration: none; font-weight: 600; }
+        .pub-note a:hover { text-decoration: underline; }
+		
+		/* 论文列表样式美化 */
+        .pub-list { color: #000000; line-height: 1.8em; font-size: 17px; margin-top: 50px; padding-left: 50px; }
+        .pub-list li { display: list-item; list-style-type: decimal; margin-bottom: 10px; color: #000000; }
+        /* 论文标题：独立成行，字号加深 */
+        .pub-list a.paper-title { display: block; color: #004499; text-decoration: none; font-weight: 600; font-size: 17px; margin-bottom: 6px; }
+        .pub-list a.paper-title:hover { text-decoration: underline; }
+        /* 姓名加粗标识 GT */
+        .GT { font-weight: bold; color: #000000; }
+		
+        #footer { text-align: center; padding: 40px 0; color: #999; font-size: 13px; border-top: 1px solid #eee; margin-top: 50px; }
+    </style>
 </head>
-<script type="text/javascript">  
- var url = window.location.href;  
- if (url.indexOf("https") < 0) {  
- url = url.replace("http:", "https:");  
- window.location.replace(url);  
- }  
- </script> 
+ 
 <body>
 <div class="content">
-        <br>
-		<div class="subtitle">
-			<h1 align="center"><strong>欢迎来到唐高民的量子输运课题组</strong></h1>
-			<h2 align="center"><strong>Quantum Transport Group at GSCAEP</strong></h1>
-		</div>
-        
-            <img src="./images/logo.png"style="width:60px;height:60px;margin-left:120px;margin-top:50px;margin-bottom:0px; padding-bottom:0px;position:absolute" />
-			<img src="./images/zd.jpg"style="width:250px;height:100px;margin-left:630px;margin-top:30px;margin-bottom:0px; padding-bottom:0px;" />
-     
- 
-		
- 
-<! ======================= navigation Bar=============================================>	
-	<div class="topmenu">
-		<div class="nav">
-			<li><a href="index.html">首页 Home </a></li>
-			<li>发表 Publications</li>
-			<li><a href="Group.html">成员 Members</a></li>
-			<li><a href="Research.html">研究 Research </a></li>
-                    
-		</div>
-	</div>	
-<! ======================= Main Content=============================================>	
-	<div class="content3">
-   		<div class="sub5">
-    		<h3> 
-			20. <strong>Gaomin Tang</strong>, Raffael L. Klees, Christoph Bruder, and Wolfgang Belzig, Phys. Rev. B 104, L241413 (2021).
-                Controlling charge and spin transport in an Ising-superconductor Josephson junction
-<br>
-            19. <strong>Gaomin Tang*</strong>, Lei Zhang, Yong Zhang, Jun Chen*, and C. T. Chan, Phys. Rev. Lett. 127, 247401 (2021).
-                Near-field energy transfer between graphene and magneto-optic media
-<br>
-            18. Jiebin Peng, <strong>Gaomin Tang*</strong>, Luqin Wang, Rair Macedo, Hong Chen, and Jie Ren*, ACS Photonics 8, 2183 (2021). 
-                Twist-induced near-field thermal switch using nonreciprocal surface magnon-polaritons
-<br>
-            17. <strong>Gaomin Tang</strong>, Christoph Bruder, and Wolfgang Belzig, Phys. Rev. Lett. 126, 237001 (2021).
-                Magnetic field-induced “mirage gap” in an Ising superconductor
-<br>
-            16. Yong Zhang*, Jian Dong, <strong>Gaomin Tang</strong>, and Hong-Liang Yi*, Phys. Rev. B 103, 195433 (2021).
-                Many-particle radiative heat transfer in a nonreciprocal graphene plasmonic cavity
-<br>
-            15. <strong>Gaomin Tang*</strong>, Jun Chen, and Lei Zhang*, ACS Photonics 8, 443 (2021).
-                Twist-induced control of near-field heat radiation between magnetic Weyl semimetals
-<br>
-            14. <strong>Gaomin Tang</strong>, Wolfgang Belzig, Ulrich Zuelicke, and Christoph Bruder, Phys. Rev. Research 2, 022068(R) (2020).
-                Signatures of the Higgs mode in transport through a normal-metal--superconductor junction
-<br>
-            13. <strong>Gaomin Tang*</strong>, Han Hoe Yap*, Jie Ren*, and Jian-Sheng Wang*, Phys. Rev. Appl. 11, 031004 (2019).
-                Anomalous near-field heat transfer in carbon-based nano-structures with edge states
-<br>
-            12. <strong>Gaomin Tang</strong>, Jiebin Peng, and Jian-Sheng Wang, Eur. Phys. J. B 92, 27 (2019).
-                Three-terminal normal-superconductor junction as thermal transistor
-<br>
-            11. <strong>Gaomin Tang*</strong>, and Jian-Sheng Wang, Phys. Rev. B 98, 125401 (2018).
-                Heat transfer statistics in extreme-near-field radiation
-<br>
-            10. <strong>Gaomin Tang</strong>, Lei Zhang*, and Jian Wang*, Phys. Rev. B 97, 224311 (2018).
-                Thermal rectification in a double quantum dots system with polaron effect
-<br>
-            9. Xiaobin Chen*, Jiangtao Yuan, <strong>Gaomin Tang</strong>, Jian Wang*, Zhaohui Zhang, Can-Ming Hu, and Hong Guo, J. Phys. D: Appl. Phys. 51, 274004 (2018).
-                Transient spin current under a thermal switch
-<br>
-            8. <strong>Gaomin Tang</strong>, Juzar Thingna*, and Jian Wang*, Phys. Rev. B 97, 155430 (2018).
-                Thermodynamics of energy, charge, and spin currents in a thermoelectric quantum-dot spin valve
-<br>
-            7. <strong>Gaomin Tang</strong>, Fuming Xu*, Shuo Mi, and Jian Wang*, Phys. Rev. B 97, 165407 (2018).
-                Spin-resolved electron waiting times in a quantum-dot spin valve
-<br>
-            6. <strong>Gaomin Tang</strong>, Xiaobin Chen, Jie Ren*, and Jian Wang*, Phys. Rev. B 97, 081407(R) (2018).
-                Rectifying full-counting statistics in a spin Seebeck engine
-<br>
-            5. <strong>Gaomin Tang</strong>, Yanxia Xing, and Jian Wang*, Phys. Rev. B 96, 075417 (2017).
-                Short-time dynamics of molecular junctions after projective measurement
-<br>
-            4. <strong>Gaomin Tang</strong>, Zhizhou Yu, and Jian Wang*, New J. Phys. 19, 083007 (2017).
-                Full-counting statistics of energy transport of molecular junctions in the polaronic regime
-<br>
-            3. Zhizhou Yu, <strong>Gao-Min Tang</strong>, and Jian Wang*, Phys. Rev. B 93, 195419 (2016).
-                Full-counting statistics of transient energy current in mesoscopic systems
-<br>
-            2. <strong>Gao-Min Tang</strong>, and Jian Wang*, Phys. Rev. B 90, 195422 (2014).
-                Full-counting statistics of charge and spin transport in the transient regime: A nonequilibrium Green’s function approach
-<br>
-            1. <strong>Gao-Min Tang</strong>, Fuming Xu, and Jian Wang*, Phys. Rev. B 89, 205310 (2014).
-                Waiting time distribution of quantum electronic transport in the transient regime    </h3>
-			
-            
-  		</div>
-		<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-	
-		<div id="footer"> <hr /> Copyright &copy; 2022 GM.T.
-		</div>
-
+    <div class="subtitle">
+        <h1>欢迎来到唐高民的量子输运课题组</h1>
+        <h2>Quantum Transport Theory Group at GSCAEP</h2>
     </div>
- 
+	
+	<img src="./images/logo.png" style="width:100px; height:100px; margin-left:90px;  margin-top:30px; position:absolute" />
+	<img src="./images/bldg.jpg" style="width:250px; height:100px; margin-left:870px; margin-top:30px;" />
+     
+	<div class="topmenu">
+        <ul class="nav">
+            <li><a href="index.html">首页 Home</a></li>
+            <li class="active-page">发表 Publications</li>
+            <li><a href="Member.html">成员 Members</a></li>
+            <li><a href="Research.html">研究 Research</a></li>    
+        </ul>
+    </div>
+	
+	<div class="pub-container">
+		<div class="pub-note">
+			An up-to-date publication list is available at 
+            <a href="https://scholar.google.com/citations?hl=en&user=mDnJ0G0AAAAJ" target="_blank">Google Scholar</a>. 
+            &nbsp;&nbsp; (First author#, corresponding author*)
+        </div>
+		
+        <ol class="pub-list" reversed="reversed">
+		
+			<li><a class="paper-title" href="https://arxiv.org/abs/2605.02265v1">The infinitesimal environmental dust as a photonic bath at infinity</a> 
+            Gaomin Tang, Yuhua Ren, and Jian-Sheng Wang, arXiv:2605.02265</li>
+			
+			<li><a class="paper-title" href="https://arxiv.org/abs/2604.23111">Spin Seebeck effect in normal-metal--chiral-insulator heterostructure</a> 
+            Jiayan Zhang, Gaoyang Li, <span class="GT">Gaomin Tang</span>*, and Yanxia Xing*, arXiv:2604.23111</li>
+		
+			<li><a class="paper-title" href="https://doi.org/10.1103/kl16-bw43">Transverse thermophotovoltaics from nonreciprocal plasmon drag in metal</a> 
+            Dingwei He and <span class="GT">Gaomin Tang</span>*, Phys. Rev. Lett. 136, 176901 (2026)</li>	
+			
+			<li><a class="paper-title" href="https://doi.org/10.1103/15hd-v4kp">Modulating near-field radiative energy and momentum transfer via rotating Weyl semimetals</a> 
+            Huimin Zhu, <span class="GT">Gaomin Tang*</span>, Lei Zhang*, and Jun Chen*, Phys. Rev. B 113, L121404 (2026)</li>	
+			
+			<li><a class="paper-title" href="https://doi.org/10.1103/715s-xcy8">Enhancing far-field thermal radiation by Floquet engineering</a> 
+            Huimin Zhu, Yuhua Ren, Hui Pan, <span class="GT">Gaomin Tang</span>, Lei Zhang, and Jian-Sheng Wang*, Phys. Rev. B 113, 085414 (2026)</li>	
+            
+            <li><a class="paper-title" href="https://doi.org/10.1103/ydwg-y4f8">Specular-Andreev reflection and Andreev interference in an Ising superconductor junction</a> 
+            Gaoyang Li, Sourabh Patil, Yanxia Xing, Wolfgang Belzig, and <span class="GT">Gaomin Tang*</span>, Phys. Rev. B 112, L081407 (2025)</li>	 
+            
+            <li><a class="paper-title" href="https://doi.org/10.1103/74rq-f642">Asymmetry-induced radiative heat transfer in Floquet systems</a> 
+            Hui Pan*, Yuhua Ren, <span class="GT">Gaomin Tang*</span>, and Jian-Sheng Wang*, Phys. Rev. B 112, L041401 (2025)</li>
+            
+            <li><a class="paper-title" href="https://doi.org/10.1103/PhysRevB.111.L060502">Spin-split Andreev bound states and diode effect in an Ising superconductor Josephson junction</a> 
+            Sourabh Patil, <span class="GT">Gaomin Tang*</span>, and Wolfgang Belzig*, Phys. Rev. B 111, L060502 (2025)</li>
+
+            <li><a class="paper-title" href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.109.L201404">Gapless superconducting state and mirage gap in altermagnets</a> 
+            Miaomiao Wei, Longjun Xiang, Fuming Xu, Lei Zhang*, <span class="GT">Gaomin Tang*</span>, and Jian Wang*, Phys. Rev. B 109, L201404 (2024)</li>
+            
+            <li><a class="paper-title" href="https://doi.org/10.1103/PhysRevB.109.085428">Modulating near-field thermal transfer through temporal drivings: a quantum many-body theory</a> 
+            <span class="GT">Gaomin Tang*</span> and Jian-Sheng Wang*, Phys. Rev. B 109, 085428 (2024)</li>
+            
+            <li><a class="paper-title" href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.109.075413">Current-induced near-field radiative energy, linear-momentum, and angular-momentum transfer</a> 
+            Huimin Zhu, <span class="GT">Gaomin Tang*</span>, Lei Zhang* and Jun Chen*, Phys. Rev. B 109, 075413 (2024)</li>
+
+            <li><a class="paper-title" href="https://www.frontiersin.org/articles/10.3389/femat.2023.1254302/full">Spectral properties of a mixed singlet-triplet Ising superconductor</a> 
+            Sourabh Patil, <span class="GT">Gaomin Tang</span>, and Wolfgang Belzig, Front. Electron. Mater 3, 1254302 (2023)</li>
+
+            <li><a class="paper-title" href="https://doi.org/10.1103/PhysRevB.104.L241413">Controlling charge and spin transport in an Ising-superconductor Josephson junction</a> 
+            <span class="GT">Gaomin Tang</span>, Raffael L. Klees, Christoph Bruder, and Wolfgang Belzig, Phys. Rev. B 104, L241413 (2021)</li>
+
+            <li><a class="paper-title" href="DOI: https://doi.org/10.1103/PhysRevLett.127.247401">Near-field energy transfer between graphene and magneto-optic media</a> 
+            <span class="GT">Gaomin Tang*</span>, Lei Zhang, Yong Zhang, Jun Chen*, and C. T. Chan, Phys. Rev. Lett. 127, 247401 (2021)</li>
+
+            <li><a class="paper-title" href="https://pubs.acs.org/doi/10.1021/acsphotonics.1c00304">Twist-induced near-field thermal switch using nonreciprocal surface magnon-polaritons</a> 
+            Jiebin Peng, <span class="GT">Gaomin Tang*</span>, Luqin Wang, Rair Macedo, Hong Chen, and Jie Ren*, ACS Photonics 8, 2183 (2021)</li>
+
+            <li><a class="paper-title" href="https://doi.org/10.1103/PhysRevLett.126.237001">Magnetic field-induced “mirage gap” in an Ising superconductor</a> 
+            <span class="GT">Gaomin Tang</span>, Christoph Bruder, and Wolfgang Belzig, Phys. Rev. Lett. 126, 237001 (2021)</li>
+
+            <li><a class="paper-title" href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.103.195433">Many-particle radiative heat transfer in a nonreciprocal graphene plasmonic cavity</a> 
+            Yong Zhang*, Jian Dong, <span class="GT">Gaomin Tang</span>, and Hong-Liang Yi*, Phys. Rev. B 103, 195433 (2021)</li>
+
+            <li><a class="paper-title" href="https://pubs.acs.org/doi/10.1021/acsphotonics.0c01706">Twist-induced control of near-field heat radiation between magnetic Weyl semimetals</a> 
+            <span class="GT">Gaomin Tang*</span>, Jun Chen, and Lei Zhang*, ACS Photonics 8, 443 (2021)</li>
+
+            <li><a class="paper-title" href="https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.2.022068">Signatures of the Higgs mode in transport through a normal-metal--superconductor junction</a> 
+            <span class="GT">Gaomin Tang</span>, Wolfgang Belzig, Ulrich Zuelicke, and Christoph Bruder, Phys. Rev. Research 2, 022068(R) (2020)</li>
+
+            <li><a class="paper-title" href="https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.11.031004">Anomalous near-field heat transfer in carbon-based nano-structures with edge states</a> 
+            <span class="GT">Gaomin Tang*</span>, Han Hoe Yap*, Jie Ren*, and Jian-Sheng Wang*, Phys. Rev. Appl. 11, 031004 (2019)</li>
+
+            <li><a class="paper-title" href="https://link.springer.com/article/10.1140/epjb/e2018-80441-4">Three-terminal normal-superconductor junction as thermal transistor</a> 
+            <span class="GT">Gaomin Tang</span>, Jiebin Peng, and Jian-Sheng Wang, Eur. Phys. J. B 92, 27 (2019)</li>
+
+            <li><a class="paper-title" href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.98.125401">Heat transfer statistics in extreme-near-field radiation</a> 
+            <span class="GT">Gaomin Tang*</span>, and Jian-Sheng Wang, Phys. Rev. B 98, 125401 (2018)</li>
+
+            <li><a class="paper-title" href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.97.224311">Thermal rectification in a double quantum dots system with polaron effect</a> 
+            <span class="GT">Gaomin Tang</span>, Lei Zhang*, and Jian Wang*, Phys. Rev. B 97, 224311 (2018)</li>
+			
+			<li><a class="paper-title" href="https://doi.org/10.1088/1361-6463/aac7ca">Transient spin current under a thermal switch</a> 
+			Xiaobin Chen, J. Yuan, <span class="GT">Gaomin Tang</span>, J. Wang, Z. Zhang, C.-M. Hu and H. Guo, J. Phys. D: Appl. Phys. 51, 274004 (2018)</li>
+
+            <li><a class="paper-title" href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.97.155430">Thermodynamics of energy, charge, and spin currents in a thermoelectric quantum-dot spin valve</a> 
+            <span class="GT">Gaomin Tang</span>, Juzar Thingna*, and Jian Wang*, Phys. Rev. B 97, 155430 (2018)</li>
+
+            <li><a class="paper-title" href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.97.165407">Spin-resolved electron waiting times in a quantum-dot spin valve</a> 
+            <span class="GT">Gaomin Tang</span>, Fuming Xu*, Shuo Mi, and Jian Wang*, Phys. Rev. B 97, 165407 (2018)</li>
+
+            <li><a class="paper-title" href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.97.081407">Rectifying full-counting statistics in a spin Seebeck engine</a> 
+            <span class="GT">Gaomin Tang</span>, Xiaobin Chen, Jie Ren*, and Jian Wang*, Phys. Rev. B 97, 081407(R) (2018)</li>
+
+            <li><a class="paper-title" href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.96.075417">Short-time dynamics of molecular junctions after projective measurement</a> 
+            <span class="GT">Gaomin Tang</span>, Yanxia Xing, and Jian Wang*, Phys. Rev. B 96, 075417 (2017)</li>
+
+            <li><a class="paper-title" href="https://iopscience.iop.org/article/10.1088/1367-2630/aa78fc/meta">Full-counting statistics of energy transport of molecular junctions in the polaronic regime</a> 
+            <span class="GT">Gaomin Tang</span>, Zhizhou Yu, and Jian Wang*, New J. Phys. 19, 083007 (2017)</li>
+
+            <li><a class="paper-title" href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.93.195419">Full-counting statistics of transient energy current in mesoscopic systems</a> 
+            Zhizhou Yu, <span class="GT">Gao-Min Tang</span>, and Jian Wang*, Phys. Rev. B 93, 195419 (2016)</li>
+
+            <li><a class="paper-title" href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.90.195422">Full-counting statistics of charge and spin transport in the transient regime</a> 
+            <span class="GT">Gao-Min Tang</span>, and Jian Wang*, Phys. Rev. B 90, 195422 (2014)</li>
+
+            <li><a class="paper-title" href="https://doi.org/10.1103/PhysRevB.89.205310">Waiting time distribution of quantum electronic transport in the transient regime</a> 
+            <span class="GT">Gao-Min Tang</span>, Fuming Xu, and Jian Wang*, Phys. Rev. B 89, 205310 (2014)</li>
+			
+        </ol>
 
 
-
-
-   
+	</div>
+	
+	<div id="footer">
+        Copyright &copy; 2026 G.TANG | Quantum Transport Theory Group
+    </div>
+</div>
 </body>
-</html>       
+</html>
